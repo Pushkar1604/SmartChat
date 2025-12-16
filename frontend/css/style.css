@@ -1,0 +1,10 @@
+body{font-family:system-ui;background:#f7fbff;color:#07203c;margin:0;padding:2rem}
+.container{max-width:700px;margin:0 auto}
+.messages{height:360px;overflow:auto;border-radius:10px;padding:1rem;background:#fff;border:1px solid #e6f0ff}
+.msg{padding:.6rem;margin:.3rem 0;border-radius:8px;max-width:80%}
+.msg.me{background:#0b69ff;color:white;margin-left:auto;text-align:right}
+.msg.remote{background:#eef6ff;color:#07203c}
+.composer{display:flex;gap:.5rem;margin-top:.5rem}
+.composer input{flex:1;padding:.6rem;border-radius:8px;border:1px solid #dbe8ff}
+.composer button{padding:.6rem 1rem;border-radius:8px;border:0;background:#0b69ff;color:#fff}
+.info{margin-top:.6rem;color:#556}

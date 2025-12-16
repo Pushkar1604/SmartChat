@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chat UI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Realtime Chat (local demo)</h1>
+    <div id="messages" class="messages" role="log" aria-live="polite"></div>
+    <form id="form" class="composer">
+      <input id="msg" placeholder="Type your message..." autocomplete="off" />
+      <button>Send</button>
+    </form>
+    <div class="info">Server status: <span id="status">disconnected</span></div>
+  </main>
+
+  <script>
+    // set the WS URL here (if using the supplied server, use ws://localhost:8080)
+    window.CHAT_WS_URL = 'ws://localhost:8080';
+  </script>
+  <script src="js/chat.js"></script>
+</body>
+</html>
